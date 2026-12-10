@@ -32,7 +32,7 @@ httptools==0.9.0
     # via uvicorn
 httpx==0.28.1
     # via dns-checker-backend
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx
