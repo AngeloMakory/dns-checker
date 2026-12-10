@@ -20,7 +20,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
 dnspython==2.9.2
     # via dns-checker-backend
-fastapi==0.165.0
+fastapi==0.165.2
     # via dns-checker-backend
 h11==0.16.0
     # via
